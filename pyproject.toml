@@ -1,0 +1,20 @@
+[project]
+name = "mcp-mastery-claude-and-langchain"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=3.0.0",
+    "python-dotenv>=1.2.1",
+    "scikit-learn>=1.8.0",
+]
+
+# uv add langchain-ollama mcp-use langchain-ollama
+# uv add python-dotenv
+# uv add pandas
+# uv remove pandas
+
+# uv add pandas scipy matplotlib "mcp[cli]"
+
+# uv add langchain-ollama mcp-use langchain-ollama
